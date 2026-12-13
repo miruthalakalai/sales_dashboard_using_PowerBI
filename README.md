@@ -24,4 +24,4 @@ This project was completed as part of my Power BI Developer Internship.
 Download the `.pbix` file and open it using Microsoft Power BI Desktop.
 
 ## Internship
-Power BI Developer Internship – Week 1
+Power BI Developer Internship – Week 1 Assignment
